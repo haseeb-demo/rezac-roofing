@@ -1,0 +1,83 @@
+{
+  "longitude": -119.73470359999999,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Rezac+Roofing/data=!4m7!3m6!1s0x80945de64813d803:0x54d88e4547748aa2!8m2!3d36.8026203!4d-119.7347036!16s%2Fg%2F11j6tf41kk!19sChIJA9gTSOZdlIARoop0R0WO2FQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "6113792922358155938",
+  "title": "Rezac Roofing",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "4835 E Pico Ave, Fresno, CA 93726",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 681-6662",
+  "plus_code": "R738+24 Fresno, California",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 36.8026203,
+  "longtitude": -119.73470359999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nlZtR4Vu5Aamgvo-sUUKnA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=7.6809826&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945de64813d803:0x54d88e4547748aa2",
+  "street_view_url": "",
+  "place_id": "ChIJA9gTSOZdlIARoop0R0WO2FQ",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "107151621763286791973",
+    "name": "Rezac Roofing (Owner)",
+    "link": "https://www.google.com/maps/contrib/107151621763286791973"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "4835 E Pico Ave",
+    "city": "Fresno",
+    "postal_code": "93726",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Kaytee Marino",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVP7RRtZ4uym7IYueDRHY-Tgas8Bh9lVp6oLh3Vx0P8odBsJ1PZ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNoajR2VjFRRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113717817807856657612/reviews?hl=en-US",
+      "posted_at_unix_micros": 1677296443746355,
+      "updated_at_unix_micros": 1677296443746355,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2023-02-25T03:40:43.746355Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
